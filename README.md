@@ -2,7 +2,7 @@
 
 
 <a href="https://www.appeeky.com">
-  <img width="1536" height="1024" alt="UA Skills" src="image.png" />
+  <img src="./.github/assets/cover.gif" alt="Animated pixel-art meadow at dawn: a puffin on a laptop among coding agents asks for an ad campaign audit, and the Apple Ads, Meta, TikTok and cross-channel budget skills report back one by one." width="100%" />
 </a>
 <div align="center">
 <p align="center">
